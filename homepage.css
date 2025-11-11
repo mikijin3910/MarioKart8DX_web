@@ -1,0 +1,106 @@
+@charset "utf-8";
+/*見出し*/
+	body{
+		font-family: 'ヒラギノ角ゴシック','游ゴシック',Noto-sans,sans-serif;
+		color:#000000;
+		/*background-image: url("image/haikei.png");*/
+	}
+/*全体の設定*/
+	body {
+		background-color: #FFFFFF;
+		line-height: 2.5;
+	}
+	h1,h2,h3,h4{
+		margin-top: 20px;
+	}
+	h1 {
+		color: #FFFFFF;
+		background-color: #8FB2BE;
+	}
+	h2 {
+		color: #2E6C83;
+		background-color: #C3D1D6;
+	}
+	h3 {
+		color: #2E6C83;
+		background-color: #C3D1D6;
+	}
+	.container {
+		max-width: 940px;
+		margin: 0 auto;
+	}
+/*グローバルメニュー*/
+	.menu-nav {
+		font-size: 18px;
+		width: 940px;
+		background-color: #2E6C83;
+	}
+
+
+	.nuv-list {
+		margin: 0;
+		padding: 0;
+		text-align: center;
+	}
+
+	.nuv-item {
+		display: inline-block;
+		padding: 20px 15px;
+		color: #000000;
+	}
+
+	.a-menu,a:visited {
+		color: #FFFFFF;
+		text-decoration: none;
+	}
+
+	.side-list-title:visited{
+		color: #000000;
+		text-decoration: none;
+	}
+
+
+	.logo-image {
+		vertical-align:bottom;
+		width: 940px;
+	}
+
+	.sidelist-title a:link {
+		color: #ff6347;
+	}
+
+	.sidelist-title a:visited {
+		color: #fea460;
+}
+
+	.sidelist-title a:hover {
+		text-decoration: underline;
+
+	}
+
+	.nav-item a:link {
+		color: #fff;
+		text-decoration: none;
+	}
+
+	.nav-item a:visited {
+		color: #fff;
+	}
+
+	.nav-item:hover {
+		background-color: #d2691e;
+	}
+
+/*表*/
+	table{
+		border: 1px solid #000000;
+		border-collapse: separate;
+	}
+
+	th,td{
+		border: 1px solid #000000;
+		background-color: #F0F0F0;
+		padding: 10px
+	}
+
+/**/

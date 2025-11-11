@@ -1,0 +1,15 @@
+@charset "utf-8";
+
+/*マルチカラム関連*/
+.wrapper {
+	display: flex;
+	jusuify-content: space-around;
+}
+
+.main-area {
+	flex-basis: 70%;
+}
+
+.sub-area {
+	flexbasis: 20%;
+}
